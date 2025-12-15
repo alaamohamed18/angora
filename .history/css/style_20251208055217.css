@@ -1,0 +1,70 @@
+ /* .icon1{
+    background-image: linear-gradient(#752AFC,#5C35F8);
+    padding: 20px;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem; 
+}
+
+.span1{
+    color: #7F22FE;
+}
+
+.pragraph{
+    font-size: 13px;
+} 
+
+.image{
+    width:40px; 
+    height:40px; 
+    object-fit:cover;
+    border-radius: 50%;
+
+} */
+
+
+
+
+
+.content{
+    background-color: #FFFBE9;
+}
+.container-fluid.bg-white {
+    border-bottom: lightgrey 1px solid;
+    padding: 10px;
+}
+
+
+
+.icon1 {
+    background-image: linear-gradient(#752AFC,#5C35F8);
+    border-radius: 10px;
+    padding: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem; 
+}
+
+.span1{
+    color: #7F22FE;
+}
+
+.addb{
+  background-image: linear-gradient(#752AFC,#5C35F8);  
+}
+
+
+.addb:hover {
+  transform: translateY(-5px); /* يرتفع لفوق */
+  box-shadow: 0 8px 15px #6B2FFB; /* ظل أنيق */
+}
+.image{
+    width:40px; 
+    height:40px; 
+    object-fit:cover;
+    border-radius: 10px;
+
+}
+
+

@@ -1,0 +1,32 @@
+/* .icon1{
+    background-image: linear-gradient(#752AFC,#5C35F8);
+    padding: 20px;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem; 
+}*/
+
+.span1{
+    color: #7F22FE;
+}
+
+.pragraph{
+    font-size: 13px;
+} 
+
+
+
+.icon1 {
+  background: #0a66c2;    
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;     
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;         /* حجم الأيقونة من FontAwesome */
+  margin-right: 10px;      /* مسافة بين الأيقونة والنص */
+}

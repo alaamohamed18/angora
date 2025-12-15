@@ -1,0 +1,356 @@
+
+.all{
+    background-color:#F8FAFC;
+}
+
+.content{
+    background-color: #FFFBE9;
+}
+.container-fluid.bg-white {
+    border-bottom: lightgrey 1px solid;
+    padding: 10px;
+
+}
+
+
+
+.icon1 {
+    background-image: linear-gradient(#752AFC,#5C35F8);
+    border-radius: 10px;
+    padding: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem; 
+}
+
+.span1{
+    color: #7F22FE;
+}
+
+.addb{
+  background-image: linear-gradient(#752AFC,#5C35F8);  
+}
+
+.addb:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 8px 15px #6c2ffb61; 
+}
+
+.belli:hover{
+color: #364153 !important;
+background-color: rgba(211, 211, 211, 0.475);
+padding: 8px;
+border-radius: 5px;
+width: 30px;
+height: 30px;
+}
+
+
+.geari:hover{
+color: #364153 !important;
+background-color: rgba(211, 211, 211, 0.475);
+padding: 8px;
+border-radius: 5px;
+width: 30px;
+height: 30px;
+}
+
+
+
+.image{
+    width:40px; 
+    height:40px; 
+    object-fit:cover;
+    border-radius: 10px;
+
+}
+
+
+
+
+.custom-card {
+    border: none;
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); 
+    background-color: #f8f9fa;   
+    padding: 10px;
+}
+
+
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: white; 
+    margin-inline-end: 15px; 
+}
+
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: start; 
+}
+
+
+.card-text {
+    font-size: 12px;
+    color: #6c757d; 
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+
+.card-title {
+    font-weight: 900;
+    color: #343a40; 
+}
+
+
+
+
+
+.icon-total {
+    background-color: #007bff; 
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.4);
+}
+
+.icon-favorites {
+    background-color: #ff9800; 
+    box-shadow: 0 4px 10px rgba(255, 152, 0, 0.4);
+}
+
+
+.icon-emergency {
+    background-color: #dc3545; 
+    box-shadow: 0 4px 10px rgba(220, 53, 69, 0.4);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* تنسيق شريط البحث المخصص */
+.search-bar-custom {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px; /* زوايا مستديرة */
+    overflow: hidden;
+    background-color: white;
+}
+
+.search-bar-custom input {
+    font-size: 1rem;
+}
+
+.search-bar-custom .input-group-text {
+    border-radius: 12px 0 0 12px !important;
+    padding-left: 1rem;
+    padding-right: 0.5rem;
+}
+
+/* تنسيق بطاقات جهات الاتصال */
+.contact-card-main {
+    border-radius: 16px;
+    border: 1px solid #e0e0e0;
+}
+
+.sidebar-card-custom {
+    border-radius: 12px;
+    border: none;
+}
+
+.sidebar-contact-card {
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+/* الأفاتار (AA) */
+.avatar-lg {
+    width: 50px;
+    height: 50px;
+    line-height: 60px;
+    font-size: 20px;
+}
+
+.avatar-sm {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 16px;
+}
+
+.avatar-text {
+    display: block;
+    border-radius:15px ;
+    text-align: center;
+    color: white;
+    background-color: #00AE82; /* لون أخضر افتراضي */
+    font-weight: bold;
+}
+
+/* شارة النجمة العلوية لبطاقة الاتصال الرئيسية */
+.star-badge-top {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: -5px;
+    left: 40px;
+    color: white;
+    background-color: #ff9800; /* برتقالي */
+    border-radius: 50%;
+    padding: 3px;
+    font-size: 10px;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.star-badge-bottom {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    bottom: -15px;
+    left: 40px;
+    color: white;
+    background-color: #FF2056; /* برتقالي */
+    border-radius: 50%;
+    padding: 3px;
+    font-size: 10px;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.iconnum{
+    color: #155DFC;
+    background-color:#DBEAFE ;
+    padding: 5px;
+    border-radius: 5px;
+    margin-right: 3p;
+}
+
+
+
+/* قائمة تفاصيل الاتصال */
+.contact-details-list li {
+    padding: 3px 0;
+    color: #4a4a4a;
+}
+
+/* تنسيق العلامات (Tags) */
+.tag-custom {
+    font-size: 0.75rem;
+    padding: 0.3em 0.7em;
+    font-weight: normal;
+}
+
+/* أيقونات الأفعال في الأسفل */
+.contact-actions .btn-icon {
+    background-color: transparent;
+    border: none;
+    padding: 0.5rem;
+}
+
+.icon-green { color: #1abc9c; } /* هاتف */
+.icon-blue { color: #3498db; } /* بريد */
+.icon-yellow { color: #f1c40f; } /* نجمة */
+.icon-red { color: #e74c3c; } /* قلب */
+.icon-muted { color: #95a5a6; } /* تعديل وحذف */
+
+/* تنسيقات الشريط الجانبي (الأيقونات والدائرة) */
+.icon-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ألوان خلفية بطاقات الشريط الجانبي */
+.bg-light-orange {
+    background-color: #fff9e6 !important;
+}
+
+.bg-light-red {
+    background-color: #ffeaea !important;
+}
+
+/* أزرار الاتصال في الشريط الجانبي */
+.btn-light-green {
+    background-color: #e9f7f0;
+    border: none;
+}
+
+.icon-green-light {
+    color: #1abc9c;
+}
+
+.btn-light-red-call {
+    background-color: #fcebeb;
+    border: none;
+}
+
+.icon-red-light {
+    color: #e74c3c;
+}
+
+/* تعديل الأفاتار للبطاقة الجانبية (الألوان) */
+.sidebar-contact-card .avatar-text.bg-success {
+    background-color: #1abc9c !important; /* لون أخضر للمفضلة */
+}
+
+.sidebar-contact-card .avatar-text.bg-danger {
+    background-color: #e74c3c !important; /* لون أحمر للطوارئ */
+}
+
+.iconuser{
+    font-size: 50px;
+    color: #3687FF;
+}
+
+.change-photo-btn{
+    background-color: #F9FAFB;
+}
+
+.change-photo-btn:hover{
+    background-color: #E5E7EB;
+}
+
+
+
+
+.spanclass{
+    color: red;
+}
+
+
